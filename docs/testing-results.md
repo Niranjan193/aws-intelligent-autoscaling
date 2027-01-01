@@ -34,4 +34,4 @@ CloudWatch Logs are used to review Lambda executions and scaling decisions.
 - Tests reflect the implementation and verification performed in the AWS practice environment.
 - Cost values are estimates, not actual billing records.
 - Live scaling is not enabled.
--
+- Scaling recommendations are generated in dry-run mode; actual Auto Scaling Group capacity remains unchanged by Lambda.
