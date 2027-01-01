@@ -108,3 +108,36 @@ AWS Asia Pacific (Sydney) — "ap-southeast-2"
 Important Note
 
 Cost values are estimates and may vary depending on AWS region, instance type, usage, and other AWS services. This project does not implement EC2 automatic recovery.
+---
+
+## Project Screenshots
+
+### 1. Auto Scaling Group
+![Auto Scaling Group](screenshots/01-autoscaling-group.png)
+
+### 2. EC2 Instances
+![EC2 Instances](screenshots/02-ec2-instances.png)
+
+### 3. Target Group Health
+![Target Group Healthy](screenshots/03-target-group-healthy.png)
+
+### 4. Application Load Balancer
+![Application Load Balancer](screenshots/04-application-load-balancer.png)
+
+### 5. Lambda Configuration
+![Lambda Function Name](screenshots/05a-lambda-function-name.png)
+
+![Lambda Runtime](screenshots/05b-lambda-runtime.png)
+
+### 6. CloudWatch Logs
+![CloudWatch Logs](screenshots/06a-lambda-cloudwatch-logs.png)
+![CloudWatch Logs](screenshots/06b-lambda-cloudwatch-logs.png)
+![CloudWatch Logs](screenshots/06c-lambda-cloudwatch-logs.png)
+
+### 7. EventBridge Schedules
+![Five Minute Rule](screenshots/07a-five-minute-rule.png)
+
+![Daily Report Rule](screenshots/07b-daily-report-rule.png)
+
+### 8. SNS Notification
+![Scale Out Recommendation](screenshots/08-scale-out-recommendation.png)
